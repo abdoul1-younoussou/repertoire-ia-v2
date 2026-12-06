@@ -1,5 +1,20 @@
 [
   {
+    "id": "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "source_name": "OpenAI News",
+    "source_url": "https://openai.com/news/rss.xml",
+    "article_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "language": "en",
+    "source_type": "official",
+    "published_at": "Sat, 05 Dec 2026 09:00:00 GMT",
+    "collected_at": "2026-12-06T16:16:37.969788+00:00",
+    "editorial_status": "a_examiner",
+    "review_status": "pending",
+    "review_note": ""
+  },
+  {
     "id": "e7551dee97c1f93891f0a091711fd11ec46cedfda21d7af328c041a67e01a6bc",
     "title": "Commitment tuning: Training reasoning models without annotated rationales",
     "summary": "General Science",
