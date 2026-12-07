@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T19:54:32.495607+00:00",
+  "generated_at": "2026-12-07T20:28:24.619176+00:00",
   "total": 407,
   "summary": {
     "ok": 64,
-    "redirect": 276,
-    "broken": 26,
-    "non_verifiable": 37,
-    "temporary_error": 0,
+    "redirect": 277,
+    "broken": 27,
+    "non_verifiable": 34,
+    "temporary_error": 1,
     "connection_error": 4,
     "invalid_url": 0
   },
@@ -180,7 +180,7 @@
       "source_file": "tools.json",
       "status": "redirect",
       "http_status": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/&emr=1&followup=https://drive.google.com/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1763511840:1796068425843845",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/&emr=1&followup=https://drive.google.com/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1879036876:1796675260483124",
       "attempts": [
         {
           "attempt": 1,
@@ -202,7 +202,7 @@
       "source_file": "tools.json",
       "status": "redirect",
       "http_status": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/&emr=1&followup=https://docs.google.com/&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-600065533:1796068425931647",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/&emr=1&followup=https://docs.google.com/&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1711216914:1796675260499023",
       "attempts": [
         {
           "attempt": 1,
@@ -268,7 +268,7 @@
       "source_file": "tools.json",
       "status": "redirect",
       "http_status": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://calendar.google.com/calendar/u/0/r&emr=1&followup=https://calendar.google.com/calendar/u/0/r&osid=1&passive=1209600&service=cl&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-83129269:1796068426132802",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://calendar.google.com/calendar/u/0/r&emr=1&followup=https://calendar.google.com/calendar/u/0/r&osid=1&passive=1209600&service=cl&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1912693620:1796675260584424",
       "attempts": [
         {
           "attempt": 1,
@@ -290,7 +290,7 @@
       "source_file": "tools.json",
       "status": "redirect",
       "http_status": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://mail.google.com/mail/u/0/&emr=1&followup=https://mail.google.com/mail/u/0/&osid=1&passive=1209600&service=mail&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1644309297:1796068426049400",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://mail.google.com/mail/u/0/&emr=1&followup=https://mail.google.com/mail/u/0/&osid=1&passive=1209600&service=mail&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S940902928:1796675260587741",
       "attempts": [
         {
           "attempt": 1,
@@ -686,7 +686,7 @@
       "source_file": "tools.json",
       "status": "redirect",
       "http_status": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fstudio.youtube.com%252F%26feature%3Dredirect_login&hl=en&passive=true&service=youtube&uilel=3&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1144048260:1796068426621295",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fstudio.youtube.com%252F%26feature%3Dredirect_login&hl=en&passive=true&service=youtube&uilel=3&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1508222995:1796675260891685",
       "attempts": [
         {
           "attempt": 1,
@@ -1984,7 +1984,7 @@
       "source_file": "tools.json",
       "status": "redirect",
       "http_status": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://chat.google.com/&emr=1&osid=1&passive=1209600&service=dynamite&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-600065533:1796068428243920",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://chat.google.com/&emr=1&osid=1&passive=1209600&service=dynamite&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S353340423:1796675261867651",
       "attempts": [
         {
           "attempt": 1,
@@ -3192,14 +3192,14 @@
       "priority": "Niveau 3 — Spécialisés",
       "url": "https://kit.com",
       "source_file": "tools.json",
-      "status": "non_verifiable",
-      "http_status": 403,
+      "status": "redirect",
+      "http_status": 200,
       "final_url": "https://kit.com/",
       "attempts": [
         {
           "attempt": 1,
-          "http_status": 403,
-          "classification": "non_verifiable",
+          "http_status": 200,
+          "classification": "redirect",
           "redirected": true
         }
       ],
@@ -3632,14 +3632,14 @@
       "priority": "Niveau 3 — Spécialisés",
       "url": "https://www.pabbly.com/connect/",
       "source_file": "tools.json",
-      "status": "non_verifiable",
-      "http_status": 403,
+      "status": "ok",
+      "http_status": 200,
       "final_url": "https://www.pabbly.com/connect/",
       "attempts": [
         {
           "attempt": 1,
-          "http_status": 403,
-          "classification": "non_verifiable",
+          "http_status": 200,
+          "classification": "ok",
           "redirected": false
         }
       ],
@@ -4142,7 +4142,7 @@
       "source_file": "tools.json",
       "status": "redirect",
       "http_status": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://tasks.google.com/&emr=1&followup=https://tasks.google.com/&passive=1209600&service=tasks&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-600065533:1796068432575350",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://tasks.google.com/&emr=1&followup=https://tasks.google.com/&passive=1209600&service=tasks&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1912693620:1796675264676400",
       "attempts": [
         {
           "attempt": 1,
@@ -4580,14 +4580,26 @@
       "priority": "Niveau 1 — Indispensables",
       "url": "https://www.capcut.com/learn",
       "source_file": "formations.json",
-      "status": "broken",
-      "http_status": 404,
+      "status": "temporary_error",
+      "http_status": 502,
       "final_url": "https://www.capcut.com/learn",
       "attempts": [
         {
           "attempt": 1,
-          "http_status": 404,
-          "classification": "broken",
+          "http_status": 502,
+          "classification": "temporary_error",
+          "redirected": false
+        },
+        {
+          "attempt": 2,
+          "http_status": 502,
+          "classification": "temporary_error",
+          "redirected": false
+        },
+        {
+          "attempt": 3,
+          "http_status": 502,
+          "classification": "temporary_error",
           "redirected": false
         }
       ],
@@ -5050,19 +5062,19 @@
           "attempt": 1,
           "http_status": null,
           "classification": "connection_error",
-          "error": "HTTPSConnectionPool(host='academy.mailchimp.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='academy.mailchimp.com', port=443) at 0x720b5916e850>, 'Connection to academy.mailchimp.com timed out. (connect timeout=12)'))"
+          "error": "HTTPSConnectionPool(host='academy.mailchimp.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='academy.mailchimp.com', port=443) at 0x703dbbf90210>, 'Connection to academy.mailchimp.com timed out. (connect timeout=12)'))"
         },
         {
           "attempt": 2,
           "http_status": null,
           "classification": "connection_error",
-          "error": "HTTPSConnectionPool(host='academy.mailchimp.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='academy.mailchimp.com', port=443) at 0x720b5908cb90>, 'Connection to academy.mailchimp.com timed out. (connect timeout=12)'))"
+          "error": "HTTPSConnectionPool(host='academy.mailchimp.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='academy.mailchimp.com', port=443) at 0x703dbbf5b350>, 'Connection to academy.mailchimp.com timed out. (connect timeout=12)'))"
         },
         {
           "attempt": 3,
           "http_status": null,
           "classification": "connection_error",
-          "error": "HTTPSConnectionPool(host='academy.mailchimp.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='academy.mailchimp.com', port=443) at 0x720b5916f390>, 'Connection to academy.mailchimp.com timed out. (connect timeout=12)'))"
+          "error": "HTTPSConnectionPool(host='academy.mailchimp.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='academy.mailchimp.com', port=443) at 0x703dbbf8fd90>, 'Connection to academy.mailchimp.com timed out. (connect timeout=12)'))"
         }
       ],
       "reason": "Échec de connexion après plusieurs tentatives.",
@@ -6662,7 +6674,7 @@
       "source_file": "formations.json",
       "status": "redirect",
       "http_status": 200,
-      "final_url": "https://docs.cloud.google.com/data-studio?visit_id=639316652382562059-688723285&rd=1",
+      "final_url": "https://docs.cloud.google.com/data-studio?visit_id=639322720697310764-2873714688&rd=1",
       "attempts": [
         {
           "attempt": 1,
@@ -7628,14 +7640,14 @@
       "priority": "Niveau 3 — Spécialisés",
       "url": "https://kit.com/creator-network",
       "source_file": "formations.json",
-      "status": "non_verifiable",
-      "http_status": 403,
+      "status": "broken",
+      "http_status": 404,
       "final_url": "https://kit.com/creator-network",
       "attempts": [
         {
           "attempt": 1,
-          "http_status": 403,
-          "classification": "non_verifiable",
+          "http_status": 404,
+          "classification": "broken",
           "redirected": false
         }
       ],
@@ -8068,14 +8080,14 @@
       "priority": "Niveau 3 — Spécialisés",
       "url": "https://www.pabbly.com/connect/tutorials/",
       "source_file": "formations.json",
-      "status": "non_verifiable",
-      "http_status": 403,
+      "status": "broken",
+      "http_status": 404,
       "final_url": "https://www.pabbly.com/connect/tutorials/",
       "attempts": [
         {
           "attempt": 1,
-          "http_status": 403,
-          "classification": "non_verifiable",
+          "http_status": 404,
+          "classification": "broken",
           "redirected": false
         }
       ],
@@ -8092,7 +8104,7 @@
       "source_file": "formations.json",
       "status": "redirect",
       "http_status": 200,
-      "final_url": "https://docs.softr.io/start-here/welcome",
+      "final_url": "https://docs.softr.io/apps/welcome",
       "attempts": [
         {
           "attempt": 1,
@@ -8894,20 +8906,20 @@
       "priority": null,
       "url": "https://www.youtube.com/watch?v=4UTn7oWvSJc",
       "source_file": "tutorials.json",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://www.youtube.com/watch?v=4UTn7oWvSJc",
+      "status": "non_verifiable",
+      "http_status": 429,
+      "final_url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3D4UTn7oWvSJc&q=EgQDKdJLGMut3NgGIjBGleCZvBwH7k3YED6b320M1gOB9l0VH7DhdhDkv9gMEOsxsiEC_6pwP_Zbm39llHoyAnJSWgFDYMPA_7HFwe6XzAE",
       "attempts": [
         {
           "attempt": 1,
-          "http_status": 200,
-          "classification": "ok",
-          "redirected": false
+          "http_status": 429,
+          "classification": "non_verifiable",
+          "redirected": true
         }
       ],
       "reason": null,
       "auto_updated": false,
-      "redirected": false
+      "redirected": true
     },
     {
       "id": "tut-claude-getting-started",
